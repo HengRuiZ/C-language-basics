@@ -7,7 +7,7 @@ main()
 {
 	LNode*L,*p,*q;
 	int i,j,k,n,e;
-	cout<<"ÇëÊäÈëÈËÊý"<<endl;
+	cout<<"è¯·è¾“å…¥äººæ•°"<<endl;
 	cin>>n;
 	if(n>0)
 	{
@@ -16,13 +16,13 @@ main()
 		L->data=i+1;
 		L->next=L;
 		q=L;
-		cout<<"´ÓµÚÒ»¸ö¿ªÊ¼£¬ÇëÊäÈëÃÜÂë"<<endl;
+		cout<<"ä»Žç¬¬ä¸€ä¸ªå¼€å§‹ï¼Œè¯·è¾“å…¥å¯†ç "<<endl;
 		cin>>L->code; 
 		for(i=1;i<n;i++)
 		{
 			p=(LNode*)malloc(sizeof(LNode));
 			p->data=i+1;
-			cout<<"ÇëÊäÈëÃÜÂë"<<endl;
+			cout<<"è¯·è¾“å…¥å¯†ç "<<endl;
 			cin>>p->code;
 			q->next=p;
 			p->next=L;
