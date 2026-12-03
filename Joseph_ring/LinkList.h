@@ -37,7 +37,7 @@ void ListInsert_L(LinkList &L,LNode*p,LNode*s)
 		q=L;
 		while(q&&q->next!=p)q=q->next;
 		if(q){q->next=s;s->next=p;}
-		else printf("p不是L中的结点");
+		else printf("p涓嶆槸L涓殑缁撶偣");
 	}
 }
 void ListDelete_L(LinkList &L,LNode*p,ElemType &e)
@@ -48,6 +48,6 @@ void ListDelete_L(LinkList &L,LNode*p,ElemType &e)
 		q=L;
 		while(q&&q->next!=p)q=q->next;
 	if(q)q->next=p->next;
-	else printf("p不是L中的结点");}
+	else printf("p涓嶆槸L涓殑缁撶偣");}
 	e=p->data;delete p;
 }
