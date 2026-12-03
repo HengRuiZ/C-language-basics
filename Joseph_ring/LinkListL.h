@@ -29,7 +29,7 @@ void PrintList_L(LNode*L)
 }
 LNode*LocateItem_LL(LinkList L,ElemType e)
 {
-	//前提是e存在于链表中 
+	//鍓嶆彁鏄痚瀛樺湪浜庨摼琛ㄤ腑 
 	LinkList p;
 	p=L;
 	while(p->next!=L&&p->data!=e)p=p->next;
@@ -45,7 +45,7 @@ void ListInsert_LL(LinkList &L,LinkList p,LNode*s)
 	{L=s;q->next=s;s->next=p;}
 	else 
 	{q->next=s;s->next=p;}
-	else printf("p不是L中的结点\n");
+	else printf("p涓嶆槸L涓殑缁撶偣\n");
 }
 void ListDelete_LL(LinkList &L,LNode*p,ElemType &e)
 {
@@ -53,7 +53,7 @@ void ListDelete_LL(LinkList &L,LNode*p,ElemType &e)
 	q=L;
 	while(q->next!=L&&q->next!=p)q=q->next;
 	if(q->next!=p)
-	printf("p不是L中的结点\n");
+	printf("p涓嶆槸L涓殑缁撶偣\n");
 	else if (q->next==L)
 	{e=p->data;L=L->next;q->next=L;delete p;}
 	else 
